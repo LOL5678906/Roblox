@@ -1,5 +1,5 @@
 getgenv().Key = "expired-never"
-local GAS_URL = "https://script.google.com/macros/s/AKfycbwHe7TPIx5x5Obw7hDzxCD-GrQ7TJF-QL-VrY2NlnZ5HUnwSC5tWB1nCjjp30xZLPFvoA/exec"
+local GAS_URL = "https://script.google.com/macros/s/AKfycbwMja4PhpcrHWgZtVaW5ONzg4zTf7-E9lh9awrb7h-aoPrA8l158t8APg07JwMj3LgDrQ/exec"
 
 local USER_KEY = getgenv().Key or ""
 
