@@ -76,7 +76,7 @@ end
 local ok, res = pcall(HttpService.JSONDecode, HttpService, raw)
 raw = nil
 if not ok or type(res) ~= "table" then
-    LocalPlayer:Kick("Bad auth response")
+    LocalPlayer:Kick("Updating.")
     return
 end
 
