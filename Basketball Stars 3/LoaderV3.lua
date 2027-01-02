@@ -1,5 +1,5 @@
-getgenv().Key = "expired-never"
-local GAS_URL = "https://script.google.com/macros/s/AKfycbwMja4PhpcrHWgZtVaW5ONzg4zTf7-E9lh9awrb7h-aoPrA8l158t8APg07JwMj3LgDrQ/exec"
+getgenv().Key = "Happy2027"
+local GAS_URL = "https://script.google.com/macros/s/AKfycbxvQfBAfk3hhj1eoBBZ3YxvJu4q4MPI4aeRONeWryyPSWC2CSZtBet8IlxWxcqtFaGrJw/exec"
 
 local USER_KEY = getgenv().Key or ""
 
@@ -76,7 +76,7 @@ end
 local ok, res = pcall(HttpService.JSONDecode, HttpService, raw)
 raw = nil
 if not ok or type(res) ~= "table" then
-    LocalPlayer:Kick("Updating.")
+    LocalPlayer:Kick("Bad auth response")
     return
 end
 
